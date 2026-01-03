@@ -1,5 +1,5 @@
 
-```
+
 # Collaborative Filtering Recommendation Engine 
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
@@ -75,6 +75,5 @@ System Recommendations:
 
 *Built by [Akshit Sharma*](https://www.google.com/search?q=https://github.com/Aksharma127)
 
-```
 
-```
+
